@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Produced with astropy.io.votable version 7.0.1
+     http://www.astropy.org/ -->
+<VOTABLE version="1.3" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/VOTable-1.3.xsd">
+ <RESOURCE type="results">
+  <INFO ID="QUERY_STATUS" name="QUERY_STATUS" value="OK"/>
+  <INFO ID="PROVIDER" name="PROVIDER" value="CDS">Associated data in VizieR (spectra/images).</INFO>
+  <INFO ID="QUERY" name="QUERY" value="SELECT TOP 1 * FROM obscore"/>
+  <TABLE ID="result_S1773196359804" name="result_S1773196359804" nrows="1">
+   <FIELD ID="access_estsize" datatype="long" name="access_estsize" ucd="phys.size;meta.file" unit="kbyte" utype="Access.Size">
+    <DESCRIPTION>
+     Estimated size of dataset in kilo bytes
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="access_format" arraysize="*" datatype="char" name="access_format" ucd="meta.code.mime" utype="Access.Format">
+    <DESCRIPTION>
+     File content format
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="access_url" arraysize="*" datatype="char" name="access_url" ucd="meta.ref.url" utype="Access.Reference">
+    <DESCRIPTION>
+     URL used to access (download) dataset
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="bib_reference" arraysize="*" datatype="char" name="bib_reference" ucd="meta.bib" utype="Curation.reference">
+    <DESCRIPTION>
+     Bibliography reference
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="calib_level" datatype="int" name="calib_level" ucd="meta.code;obs.calib" utype="Obs.calibLevel">
+    <DESCRIPTION>
+     Calibration level
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="dataproduct_type" arraysize="*" datatype="char" name="dataproduct_type" ucd="meta.id" utype="Obs.dataProductType">
+    <DESCRIPTION>
+     Data product
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="em_band" arraysize="*" datatype="char" name="em_band" unit="spect">
+    <DESCRIPTION>
+     Spectral band
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="em_max" datatype="double" name="em_max" ucd="em.wl;stat.max" utype="Char.SpectralAxis.Coverage.Bounds.Limits.Interval.HiLim">
+    <DESCRIPTION>
+     Stop in spectral coordinates
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="em_min" datatype="double" name="em_min" ucd="em.wl;stat.min" utype="Char.SpectralAxis.Coverage.Bounds.Limits.Interval.LoLim">
+    <DESCRIPTION>
+     Start in spectral coordinates
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="extension" datatype="int" name="extension" unit="meta.code">
+    <DESCRIPTION>
+     Extension (HDU)
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="facility_name" arraysize="*" datatype="char" name="facility_name" ucd="meta.id;instr.tel" utype="Provenance.ObsConfig.facility.name">
+    <DESCRIPTION>
+     Name of the facility used for this observation
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="has_wcs" datatype="int" name="has_wcs" unit="meta.code">
+    <DESCRIPTION>
+     WCS detected
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="instrument_name" arraysize="*" datatype="char" name="instrument_name" ucd="meta.id;instr" utype="Provenance.ObsConfig.instrument.name">
+    <DESCRIPTION>
+     Name of the instrument used for this observation
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="obs_collection" arraysize="*" datatype="char" name="obs_collection" ucd="meta.id" utype="DataID.Collection">
+    <DESCRIPTION>
+     Name of the data collection
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="obs_id" arraysize="*" datatype="char" name="obs_id" ucd="meta.id" utype="DataID.observationID">
+    <DESCRIPTION>
+     Observation ID
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="obs_publisher_did" arraysize="*" datatype="char" name="obs_publisher_did" ucd="meta.ref.url;meta.curation" utype="Curation.PublisherDID">
+    <DESCRIPTION>
+     Dataset identifier given by the publisher
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="oidsaada" arraysize="*" datatype="char" name="oidsaada" ucd="meta.code">
+    <DESCRIPTION>
+     internal Saada OID (non persistent)
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="o_ucd" arraysize="*" datatype="char" name="o_ucd" ucd="meta.ucd" utype="Char.ObservableAxis.ucd">
+    <DESCRIPTION>
+     UCD of observable
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="pol_states" arraysize="*" datatype="char" name="pol_states" ucd="meta.code;phys.polarization" utype="Char.PolarizationAxis.stateList">
+    <DESCRIPTION>
+     List of polarization states
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="s_dec" datatype="double" name="s_dec" ucd="pos.eq.dec" unit="deg" utype="Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C2">
+    <DESCRIPTION>
+     Central declination, ICRS
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="s_fov" datatype="double" name="s_fov" ucd="phys.angSize;instr.fov" unit="deg" utype="Char.SpatialAxis.Coverage.Bounds.Extent.diameter">
+    <DESCRIPTION>
+     Diameter (bounds) of the covered region
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="s_ra" datatype="double" name="s_ra" ucd="pos.eq.ra" unit="deg" utype="Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C1">
+    <DESCRIPTION>
+     Central right ascension, ICRS
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="s_region" arraysize="*" datatype="char" name="s_region" ucd="phys.angArea;obs" utype="Char.SpatialAxis.Coverage.Support.Area">
+    <DESCRIPTION>
+     Region covered as specified in STC or ADQL
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="s_resolution" datatype="double" name="s_resolution" ucd="pos.angResolution" unit="arcsec" utype="Char.SpatialAxis.Resolution.refval">
+    <DESCRIPTION>
+     Spatial resolution of data as FWHM
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="target_name" arraysize="*" datatype="char" name="target_name" ucd="meta.id;src" utype="Target.Name">
+    <DESCRIPTION>
+     Astronomical object observed
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="t_exptime" datatype="double" name="t_exptime" ucd="time.duration;obs.exposure" utype="Char.TimeAxis.Coverage.Support.Extent">
+    <DESCRIPTION>
+     Total exposure time
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="t_max" datatype="double" name="t_max" ucd="time.start;obs.exposure" utype="Char.TimeAxis.Coverage.Bounds.Limits.Interval.StopTime">
+    <DESCRIPTION>
+     Stop time in MJD
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="t_min" datatype="double" name="t_min" ucd="time.start;obs.exposure" utype="Char.TimeAxis.Coverage.Bounds.Limits.Interval.StartTime">
+    <DESCRIPTION>
+     Start time in MJD
+    </DESCRIPTION>
+   </FIELD>
+   <FIELD ID="t_resolution" datatype="double" name="t_resolution" ucd="time.resolution" utype="Char.TimeAxis.Resolution.refval">
+    <DESCRIPTION>
+     Temporal resolution FWHM
+    </DESCRIPTION>
+   </FIELD>
+   <DATA>
+    <TABLEDATA>
+     <TR>
+      <TD>123</TD>
+      <TD>application/fits</TD>
+      <TD>https://cdsarc.cds.unistra.fr/saadavizier/download?oid=864975008613535273</TD>
+      <TD>2016A&amp;A...591A...5L</TD>
+      <TD>-1</TD>
+      <TD>image</TD>
+      <TD>IR</TD>
+      <TD>0.0001</TD>
+      <TD>1e-06</TD>
+      <TD/>
+      <TD>Spitzer</TD>
+      <TD>5</TD>
+      <TD>IRAC</TD>
+      <TD>J/A+A/591/A5</TD>
+      <TD>G002.210-0.049_I4.fits</TD>
+      <TD>ivo://CDS.VizieR/J/A+A/591/A5?res=G002.210-0.049_I4.fits</TD>
+      <TD>864975008613535273</TD>
+      <TD>obs.image</TD>
+      <TD>NotSet</TD>
+      <TD>-27.066588334506758</TD>
+      <TD>0.15000002999999998</TD>
+      <TD>267.73894051462867</TD>
+      <TD>Polygon ICRS  2.345000469 -0.11833335699999999  2.0733337480000005 -0.11833335699999999  2.073333748 0.031666673  2.345000469 0.031666673</TD>
+      <TD>8.485283071294845</TD>
+      <TD>G002.210-0.049</TD>
+      <TD/>
+      <TD/>
+      <TD/>
+      <TD/>
+     </TR>
+    </TABLEDATA>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>
